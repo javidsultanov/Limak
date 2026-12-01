@@ -1,0 +1,17 @@
+{
+  "id": "usr_0082319",
+  "customerCode": "0082319",
+  "accountType": "individual",
+  "firstName": "Aysel",
+  "lastName": "Məmmədova",
+  "phone": "+994501234567",
+  "email": "aysel@example.com",
+  "birthDate": "1999-01-10",
+  "gender": "female",
+  "idCardNumber": "AA1234567",
+  "fin": "7ABC12D",
+  "homeAddress": "Bakı, Nərimanov r., Əhməd Rəcəbli küç. 12",
+  "branchId": "br_narimanov",
+  "language": "az",
+  "notifications": { "parcelStatus": true, "promotions": false }
+}

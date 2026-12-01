@@ -1,0 +1,226 @@
+[
+  {
+    "id": "LMK001793071",
+    "country": "TR",
+    "store": "Trendyol",
+    "productName": "Simsiz qulaqlıq",
+    "category": "electronics",
+    "quantity": 1,
+    "weightKg": 0.2,
+    "price": {
+      "amount": 1249,
+      "currency": "TRY"
+    },
+    "priceUSD": 30.4,
+    "shippingUSD": 3.5,
+    "shippingAZN": 5.95,
+    "status": "awaitingDeclaration",
+    "paymentStatus": "unpaid",
+    "isDeclared": false,
+    "orderDate": "2026-10-10T15:33:00+04:00",
+    "trackingNumber": "TY-26101299S2U8",
+    "invoiceFileName": null,
+    "photos": [],
+    "timeline": [
+      {
+        "status": "foreignWarehouse",
+        "date": "2026-10-12T09:18:00+04:00",
+        "location": "İstanbul"
+      },
+      {
+        "status": "awaitingDeclaration",
+        "date": "2026-10-12T09:20:00+04:00",
+        "location": null
+      },
+      {
+        "status": "inTransit",
+        "date": null,
+        "location": null
+      },
+      {
+        "status": "customs",
+        "date": null,
+        "location": null
+      },
+      {
+        "status": "inBaku",
+        "date": null,
+        "location": null
+      },
+      {
+        "status": "delivered",
+        "date": null,
+        "location": null
+      }
+    ]
+  },
+  {
+    "id": "LMK001782205",
+    "country": "TR",
+    "store": "Trendyol",
+    "productName": "Qış gödəkçəsi",
+    "category": "clothing",
+    "quantity": 1,
+    "weightKg": 1.4,
+    "price": {
+      "amount": 2507,
+      "currency": "TRY"
+    },
+    "priceUSD": 60.4,
+    "shippingUSD": 5.9,
+    "shippingAZN": 10.03,
+    "status": "inBaku",
+    "paymentStatus": "unpaid",
+    "isDeclared": true,
+    "orderDate": "2026-10-14T11:02:00+04:00",
+    "trackingNumber": "TY-26101455K7Q1",
+    "invoiceFileName": "IMG_2041.jpg",
+    "photos": [
+      "parcel_LMK001782205_1"
+    ],
+    "timeline": [
+      {
+        "status": "foreignWarehouse",
+        "date": "2026-10-16T10:05:00+04:00",
+        "location": "İstanbul"
+      },
+      {
+        "status": "awaitingDeclaration",
+        "date": "2026-10-16T18:40:00+04:00",
+        "location": null
+      },
+      {
+        "status": "inTransit",
+        "date": "2026-10-18T07:30:00+04:00",
+        "location": null
+      },
+      {
+        "status": "customs",
+        "date": "2026-10-21T12:10:00+04:00",
+        "location": "Bakı"
+      },
+      {
+        "status": "inBaku",
+        "date": "2026-10-23T09:00:00+04:00",
+        "location": "Nərimanov filialı"
+      },
+      {
+        "status": "delivered",
+        "date": null,
+        "location": null
+      }
+    ]
+  },
+  {
+    "id": "LMK001801146",
+    "country": "US",
+    "store": "Amazon",
+    "productName": "Smart saat",
+    "category": "electronics",
+    "quantity": 1,
+    "weightKg": 0.6,
+    "price": {
+      "amount": 89.0,
+      "currency": "USD"
+    },
+    "priceUSD": 89.0,
+    "shippingUSD": 7.0,
+    "shippingAZN": 11.9,
+    "status": "inTransit",
+    "paymentStatus": "unpaid",
+    "isDeclared": true,
+    "orderDate": "2026-10-15T20:14:00+04:00",
+    "trackingNumber": "TBA318845502219",
+    "invoiceFileName": "amazon_invoice.pdf",
+    "photos": [],
+    "timeline": [
+      {
+        "status": "foreignWarehouse",
+        "date": "2026-10-19T08:45:00+04:00",
+        "location": "Wilmington, DE"
+      },
+      {
+        "status": "awaitingDeclaration",
+        "date": "2026-10-19T21:02:00+04:00",
+        "location": null
+      },
+      {
+        "status": "inTransit",
+        "date": "2026-10-21T16:20:00+04:00",
+        "location": null
+      },
+      {
+        "status": "customs",
+        "date": null,
+        "location": null
+      },
+      {
+        "status": "inBaku",
+        "date": null,
+        "location": null
+      },
+      {
+        "status": "delivered",
+        "date": null,
+        "location": null
+      }
+    ]
+  },
+  {
+    "id": "LMK001769310",
+    "country": "TR",
+    "store": "Trendyol",
+    "productName": "İdman ayaqqabısı",
+    "category": "shoes",
+    "quantity": 1,
+    "weightKg": 1.6,
+    "price": {
+      "amount": 1992,
+      "currency": "TRY"
+    },
+    "priceUSD": 48.0,
+    "shippingUSD": 5.9,
+    "shippingAZN": 10.03,
+    "status": "delivered",
+    "paymentStatus": "paid",
+    "isDeclared": true,
+    "orderDate": "2026-10-02T13:27:00+04:00",
+    "trackingNumber": "TY-26100231B4M9",
+    "invoiceFileName": "invoice_ayaqqabi.jpg",
+    "photos": [
+      "parcel_LMK001769310_1"
+    ],
+    "timeline": [
+      {
+        "status": "foreignWarehouse",
+        "date": "2026-10-04T11:00:00+04:00",
+        "location": "İstanbul"
+      },
+      {
+        "status": "awaitingDeclaration",
+        "date": "2026-10-04T19:15:00+04:00",
+        "location": null
+      },
+      {
+        "status": "inTransit",
+        "date": "2026-10-07T06:50:00+04:00",
+        "location": null
+      },
+      {
+        "status": "customs",
+        "date": "2026-10-10T10:30:00+04:00",
+        "location": "Bakı"
+      },
+      {
+        "status": "inBaku",
+        "date": "2026-10-12T09:00:00+04:00",
+        "location": "Nərimanov filialı"
+      },
+      {
+        "status": "delivered",
+        "date": "2026-10-18T17:42:00+04:00",
+        "location": "Nərimanov filialı"
+      }
+    ]
+  }
+]

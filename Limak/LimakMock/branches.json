@@ -1,0 +1,23 @@
+[
+  {
+    "id": "br_narimanov",
+    "name": { "az": "Nərimanov", "ru": "Нариманов", "en": "Narimanov" },
+    "address": { "az": "Əhməd Rəcəbli küç. 8", "ru": "ул. Ахмеда Раджабли, 8", "en": "8 Ahmad Rajabli St." },
+    "workingHours": { "az": "B.e. – Şənbə, 09:00 – 19:00", "ru": "Пн – Сб, 09:00 – 19:00", "en": "Mon – Sat, 09:00 – 19:00" },
+    "phone": "+994123456789", "latitude": 40.4093, "longitude": 49.8671
+  },
+  {
+    "id": "br_yasamal",
+    "name": { "az": "Yasamal", "ru": "Ясамал", "en": "Yasamal" },
+    "address": { "az": "Şərifzadə küç. 45 (nümunə)", "ru": "ул. Шарифзаде, 45 (пример)", "en": "45 Sharifzade St. (sample)" },
+    "workingHours": { "az": "B.e. – Şənbə, 10:00 – 20:00", "ru": "Пн – Сб, 10:00 – 20:00", "en": "Mon – Sat, 10:00 – 20:00" },
+    "phone": "+994123456791", "latitude": 40.3867, "longitude": 49.8136
+  },
+  {
+    "id": "br_sumgait",
+    "name": { "az": "Sumqayıt", "ru": "Сумгаит", "en": "Sumgait" },
+    "address": { "az": "Sülh küç. 21 (nümunə)", "ru": "ул. Сюльх, 21 (пример)", "en": "21 Sulh St. (sample)" },
+    "workingHours": { "az": "B.e. – Cümə, 10:00 – 18:00", "ru": "Пн – Пт, 10:00 – 18:00", "en": "Mon – Fri, 10:00 – 18:00" },
+    "phone": "+994183456792", "latitude": 40.5897, "longitude": 49.6686
+  }
+]

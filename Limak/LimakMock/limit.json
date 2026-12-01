@@ -1,0 +1,12 @@
+{
+  "periodStart": "2026-09-24T00:00:00+04:00",
+  "periodEnd": "2026-10-23T23:59:59+04:00",
+  "limitUSD": 300,
+  "usedUSD": 250.10,
+  "items": [
+    { "parcelId": "LMK001801146", "productName": "Smart saat", "priceUSD": 89.00, "shippingUSD": 7.00 },
+    { "parcelId": "LMK001782205", "productName": "Qış gödəkçəsi", "priceUSD": 60.40, "shippingUSD": 5.90 },
+    { "parcelId": "LMK001769310", "productName": "İdman ayaqqabısı", "priceUSD": 48.00, "shippingUSD": 5.90 },
+    { "parcelId": "LMK001793071", "productName": "Simsiz qulaqlıq", "priceUSD": 30.40, "shippingUSD": 3.50 }
+  ]
+}
