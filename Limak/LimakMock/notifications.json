@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ntf_501", "kind": "parcel", "isRead": false, "parcelId": "LMK001782205", "date": "2026-10-23T09:05:00+04:00",
+    "title": { "az": "Bağlama Bakı anbarına çatdı", "ru": "Посылка прибыла на склад в Баку", "en": "Parcel arrived at the Baku warehouse" },
+    "body":  { "az": "LMK001782205 təhvil üçün hazırdır. Çatdırılma haqqını ödəyin.", "ru": "LMK001782205 готова к выдаче. Оплатите доставку.", "en": "LMK001782205 is ready for pickup. Please pay the delivery fee." }
+  },
+  {
+    "id": "ntf_500", "kind": "declaration", "isRead": false, "parcelId": "LMK001793071", "date": "2026-10-23T06:10:00+04:00",
+    "title": { "az": "Bəyan tələb olunur", "ru": "Требуется декларация", "en": "Declaration required" },
+    "body":  { "az": "LMK001793071 üçün Smart Customs bəyanını göndərin.", "ru": "Отправьте декларацию Smart Customs для LMK001793071.", "en": "Submit the Smart Customs declaration for LMK001793071." }
+  },
+  {
+    "id": "ntf_499", "kind": "balance", "isRead": true, "parcelId": null, "date": "2026-10-22T14:32:00+04:00",
+    "title": { "az": "Balans artırıldı", "ru": "Баланс пополнен", "en": "Balance topped up" },
+    "body":  { "az": "+10.00 ₼ hesabınıza əlavə olundu.", "ru": "На ваш счёт зачислено +10.00 ₼.", "en": "+10.00 ₼ was added to your account." }
+  },
+  {
+    "id": "ntf_498", "kind": "campaign", "isRead": true, "parcelId": null, "date": "2026-10-20T12:00:00+04:00",
+    "title": { "az": "Həftəsonu endirimi", "ru": "Скидка на выходные", "en": "Weekend discount" },
+    "body":  { "az": "Türkiyədən 1 kq-a qədər bağlamalar 3.00 $. (Nümunə)", "ru": "Посылки из Турции до 1 кг за 3.00 $. (Пример)", "en": "Parcels from Turkey up to 1 kg for 3.00 $. (Sample)" }
+  }
+]

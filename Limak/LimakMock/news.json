@@ -1,0 +1,17 @@
+[
+  {
+    "id": "nws_31", "date": "2026-10-20T10:00:00+04:00",
+    "title": { "az": "Smart Customs bəyanı tətbiqdə", "ru": "Декларация Smart Customs в приложении", "en": "Smart Customs declaration in the app" },
+    "body":  { "az": "Bəyanı birbaşa bağlama səhifəsindən göndərə bilərsiniz. (Nümunə xəbər)", "ru": "Теперь декларацию можно отправить прямо со страницы посылки. (Пример новости)", "en": "You can now submit a declaration right from the parcel page. (Sample news)" }
+  },
+  {
+    "id": "nws_30", "date": "2026-10-08T10:00:00+04:00",
+    "title": { "az": "Bayram qrafiki", "ru": "Праздничный график", "en": "Holiday schedule" },
+    "body":  { "az": "Filialların iş saatları dəyişir. (Nümunə xəbər)", "ru": "Часы работы филиалов меняются. (Пример новости)", "en": "Branch working hours are changing. (Sample news)" }
+  },
+  {
+    "id": "nws_29", "date": "2026-06-12T10:00:00+04:00",
+    "title": { "az": "Temu sifarişləri üçün yeni qaydalar", "ru": "Новые правила для заказов Temu", "en": "New rules for Temu orders" },
+    "body":  { "az": "Türkiyə anbarına gələn sifarişlərin çatdırılma müddəti haqqında. (Nümunə xəbər)", "ru": "О сроках доставки заказов, приходящих на склад в Турции. (Пример новости)", "en": "About delivery times for orders arriving at the Turkey warehouse. (Sample news)" }
+  }
+]

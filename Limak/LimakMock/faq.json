@@ -1,0 +1,22 @@
+[
+  {
+    "id": "faq_1",
+    "question": { "az": "Çatdırılma haqqı necə hesablanır?", "ru": "Как рассчитывается стоимость доставки?", "en": "How is the delivery fee calculated?" },
+    "answer":   { "az": "Faktiki çəki ilə həcm çəkisindən böyüyü tətbiq olunur. Həcm çəkisi = uzunluq × en × hündürlük (sm) ÷ 5000.", "ru": "Применяется больший из фактического и объёмного веса. Объёмный вес = длина × ширина × высота (см) ÷ 5000.", "en": "The greater of actual and volumetric weight applies. Volumetric weight = length × width × height (cm) ÷ 5000." }
+  },
+  {
+    "id": "faq_2",
+    "question": { "az": "Bağlamamı necə bəyan edim?", "ru": "Как задекларировать посылку?", "en": "How do I declare my parcel?" },
+    "answer":   { "az": "Bağlama xarici anbara çatanda «Bəyan et» düyməsini basın, məlumatları doldurun və qaiməni yükləyin.", "ru": "Когда посылка поступит на зарубежный склад, нажмите «Задекларировать», заполните данные и загрузите инвойс.", "en": "When the parcel reaches the foreign warehouse, tap “Declare”, fill in the details and upload the invoice." }
+  },
+  {
+    "id": "faq_3",
+    "question": { "az": "Aylıq 300 $ limiti nədir?", "ru": "Что такое месячный лимит 300 $?", "en": "What is the 300 $ monthly limit?" },
+    "answer":   { "az": "30 gün ərzində şəxsi istifadə üçün gətirilən bağlamaların dəyəri və çatdırılma haqqı birlikdə 300 $-ı keçdikdə gömrük rüsumu tətbiq edilir.", "ru": "Если за 30 дней стоимость посылок для личного пользования вместе с доставкой превышает 300 $, взимается таможенная пошлина.", "en": "If the value of personal parcels plus delivery exceeds 300 $ within 30 days, customs duty applies." }
+  },
+  {
+    "id": "faq_4",
+    "question": { "az": "Balansı necə artırım?", "ru": "Как пополнить баланс?", "en": "How do I top up my balance?" },
+    "answer":   { "az": "MilliÖN terminalında limak.az seçin, kodu və müştəri kodunuzu daxil edin, ya da bank kartı ilə ödəyin.", "ru": "В терминале MilliÖN выберите limak.az, введите код и ваш клиентский код, либо оплатите банковской картой.", "en": "At a MilliÖN terminal choose limak.az and enter the code and your customer code, or pay by bank card." }
+  }
+]

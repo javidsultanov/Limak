@@ -1,0 +1,23 @@
+[
+  {
+    "country": "TR",
+    "volumetricDivisor": 5000,
+    "ranges": [
+      { "minKg": 0,  "maxKg": 1,    "priceUSD": 3.50,  "isPerKg": false },
+      { "minKg": 1,  "maxKg": 2,    "priceUSD": 5.90,  "isPerKg": false },
+      { "minKg": 2,  "maxKg": 5,    "priceUSD": 9.80,  "isPerKg": false },
+      { "minKg": 5,  "maxKg": 10,   "priceUSD": 17.50, "isPerKg": false },
+      { "minKg": 10, "maxKg": null, "priceUSD": 1.60,  "isPerKg": true }
+    ]
+  },
+  {
+    "country": "US",
+    "volumetricDivisor": 5000,
+    "ranges": [
+      { "minKg": 0,  "maxKg": 0.5,  "priceUSD": 4.99,  "isPerKg": false },
+      { "minKg": 0.5,"maxKg": 1,    "priceUSD": 7.00,  "isPerKg": false },
+      { "minKg": 1,  "maxKg": 5,    "priceUSD": 6.50,  "isPerKg": true },
+      { "minKg": 5,  "maxKg": null, "priceUSD": 5.90,  "isPerKg": true }
+    ]
+  }
+]

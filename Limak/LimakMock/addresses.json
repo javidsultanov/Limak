@@ -1,0 +1,26 @@
+[
+  {
+    "country": "TR",
+    "fields": [
+      { "key": "fullName", "label": { "az": "Ad, Soyad", "ru": "Имя, фамилия", "en": "Full name" }, "value": "Aysel Məmmədova 0082319" },
+      { "key": "addressTitle", "label": { "az": "Adres başlığı", "ru": "Название адреса", "en": "Address title" }, "value": "LİMAK – 0082319" },
+      { "key": "addressLine", "label": { "az": "Adres", "ru": "Адрес", "en": "Address" }, "value": "Gürsel mah. Bahçeler cad. Erdoğan iş merkezi 37-39B" },
+      { "key": "city", "label": { "az": "İl / İlçe", "ru": "Город / район", "en": "City / District" }, "value": "İstanbul / Kağıthane" },
+      { "key": "neighborhood", "label": { "az": "Semt", "ru": "Квартал", "en": "Neighbourhood" }, "value": "Gürsel" },
+      { "key": "postalCode", "label": { "az": "Poçt kodu", "ru": "Индекс", "en": "Postal code" }, "value": "34400" },
+      { "key": "phone", "label": { "az": "Telefon", "ru": "Телефон", "en": "Phone" }, "value": "+90 212 555 01 23" }
+    ]
+  },
+  {
+    "country": "US",
+    "fields": [
+      { "key": "fullName", "label": { "az": "Ad, Soyad", "ru": "Имя, фамилия", "en": "Full name" }, "value": "Aysel Mammadova" },
+      { "key": "addressLine", "label": { "az": "Ünvan 1", "ru": "Адрес 1", "en": "Address line 1" }, "value": "1200 Harbor Blvd" },
+      { "key": "addressLine2", "label": { "az": "Ünvan 2", "ru": "Адрес 2", "en": "Address line 2" }, "value": "Suite LMK0082319" },
+      { "key": "city", "label": { "az": "Şəhər", "ru": "Город", "en": "City" }, "value": "Wilmington" },
+      { "key": "state", "label": { "az": "Ştat", "ru": "Штат", "en": "State" }, "value": "DE" },
+      { "key": "postalCode", "label": { "az": "ZIP kod", "ru": "ZIP-код", "en": "ZIP code" }, "value": "19801" },
+      { "key": "phone", "label": { "az": "Telefon", "ru": "Телефон", "en": "Phone" }, "value": "+1 302 555 0142" }
+    ]
+  }
+]

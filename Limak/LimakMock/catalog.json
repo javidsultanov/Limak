@@ -1,0 +1,29 @@
+{
+  "categories": [
+    { "id": "electronics", "title": { "az": "Elektronika", "ru": "Электроника", "en": "Electronics" } },
+    { "id": "clothing", "title": { "az": "Geyim", "ru": "Одежда", "en": "Clothing" } },
+    { "id": "shoes", "title": { "az": "Ayaqqabı", "ru": "Обувь", "en": "Shoes" } },
+    { "id": "cosmetics", "title": { "az": "Kosmetika", "ru": "Косметика", "en": "Cosmetics" } },
+    { "id": "health", "title": { "az": "Sağlamlıq", "ru": "Здоровье", "en": "Health" } },
+    { "id": "home", "title": { "az": "Ev əşyaları", "ru": "Товары для дома", "en": "Home goods" } },
+    { "id": "other", "title": { "az": "Digər", "ru": "Другое", "en": "Other" } }
+  ],
+  "supportTopics": [
+    { "id": "delayed", "title": { "az": "Gecikən sifariş", "ru": "Задержка заказа", "en": "Delayed order" } },
+    { "id": "payment", "title": { "az": "Ödəniş", "ru": "Оплата", "en": "Payment" } },
+    { "id": "declaration", "title": { "az": "Bəyan", "ru": "Декларация", "en": "Declaration" } },
+    { "id": "damaged", "title": { "az": "Zədələnmiş bağlama", "ru": "Повреждённая посылка", "en": "Damaged parcel" } },
+    { "id": "other", "title": { "az": "Digər", "ru": "Другое", "en": "Other" } }
+  ],
+  "contact": {
+    "callCenter": "+994123456789",
+    "customerService": "+994123456790",
+    "email": "info@limak.az",
+    "chatAvailable": true
+  },
+  "config": {
+    "minSupportedVersion": "3.0.0",
+    "latestVersion": "3.0.0",
+    "maintenance": null
+  }
+}

@@ -1,0 +1,5 @@
+[
+  { "id": "trx_1003", "type": "topUp",   "amountAZN": 10.00,  "balanceAfterAZN": 22.50, "date": "2026-10-22T14:32:00+04:00", "method": "milliOnTerminal", "parcelId": null },
+  { "id": "trx_1002", "type": "payment", "amountAZN": -10.03, "balanceAfterAZN": 12.50, "date": "2026-10-18T11:05:00+04:00", "method": null, "parcelId": "LMK001769310" },
+  { "id": "trx_1001", "type": "topUp",   "amountAZN": 20.00,  "balanceAfterAZN": 22.53, "date": "2026-10-15T19:48:00+04:00", "method": "bankCard", "parcelId": null }
+]
