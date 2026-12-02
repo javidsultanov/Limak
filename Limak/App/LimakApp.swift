@@ -13,7 +13,7 @@ struct LimakApp: App {
     
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
                 .environment(\.locale, language.locale)
                 .preferredColorScheme(.light)
         }
