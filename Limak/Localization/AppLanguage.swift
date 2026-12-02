@@ -9,8 +9,8 @@ import Foundation
 
 enum AppLanguage: String, CaseIterable, Identifiable {
     case english = "en"
-    case azerbaijani = "az"
-    case russian = "rus"
+    case azerbaijani = "az-AZ"
+    case russian = "ru"
     
     var id: String { rawValue }
     var locale: Locale { Locale(identifier: rawValue) }
@@ -29,7 +29,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     static var deviceDefault: AppLanguage {
         let language = Locale.preferredLanguages.first ?? ""
         if language.hasPrefix("en") { return .english }
-        if language.hasPrefix("rus") { return .russian }
+        if language.hasPrefix("ru") { return .russian }
         return .azerbaijani
     }
 }
