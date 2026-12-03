@@ -14,10 +14,6 @@ struct ParcelsView: View {
             .foregroundStyle(.titleText)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .background(.screenBackground)
-            .font(.limakLargeTitle)
-            .foregroundStyle(.textPrimary)
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .background(.backgroundScreen)
     }
 }
 

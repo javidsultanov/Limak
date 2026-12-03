@@ -22,10 +22,5 @@ final class LanguageViewModel {
     
     func setBackgroundColor(isSelected: Bool) -> Color {
         isSelected ? .selectedBackground : .cardBackground
-        isSelected ? .brandPrimary : .textTertiary
-    }
-    
-    func setBackgroundColor(isSelected: Bool) -> Color {
-        isSelected ? .brandSoft : .surface
     }
 }

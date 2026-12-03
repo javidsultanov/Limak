@@ -33,7 +33,6 @@ struct MainTabView: View {
                 .tag(AppTab.menu)
         }
         .tint(.brand)
-        .tint(.brandPrimary)
     }
 }
 

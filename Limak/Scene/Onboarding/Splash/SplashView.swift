@@ -11,7 +11,6 @@ struct SplashView: View {
     var body: some View {
         ZStack {
             Color.brand.ignoresSafeArea()
-            Color.brandPrimary.ignoresSafeArea()
             
             Image("limak.logo")
                 .resizable()
