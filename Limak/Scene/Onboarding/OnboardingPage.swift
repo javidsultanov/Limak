@@ -25,7 +25,7 @@ enum OnboardingPage: Int, CaseIterable, Identifiable {
         }
     }
     
-    var title: String {
+    var title: LocalizedStringKey {
         switch self {
         case .order:
             "onboarding.order.title"
@@ -36,7 +36,7 @@ enum OnboardingPage: Int, CaseIterable, Identifiable {
         }
     }
     
-    var text: String {
+    var text: LocalizedStringKey {
         switch self {
         case .order:
             "onboarding.order.text"
