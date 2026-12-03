@@ -17,6 +17,11 @@ final class LanguageViewModel {
     }
     
     func setIconColor(isSelected: Bool) -> Color {
+        isSelected ? .brand : .fieldPlaceholderText
+    }
+    
+    func setBackgroundColor(isSelected: Bool) -> Color {
+        isSelected ? .selectedBackground : .cardBackground
         isSelected ? .brandPrimary : .textTertiary
     }
     

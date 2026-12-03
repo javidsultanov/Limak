@@ -21,12 +21,15 @@ struct LanguageList: View {
                 } label: {
                     HStack(spacing: Spacing.m) {
                         Text(language.title)
+                            .font(.rowTitleFont)
+                            .foregroundStyle(.titleText)
                             .font(.limakHeadline)
                             .foregroundStyle(.textPrimary)
                         
                         Spacer()
                         
                         Image(systemName: viewModel.setIconImage(isSelected: isSelected))
+                            .font(.title3)
                             .font(.limakTitle3)
                             .foregroundStyle(viewModel.setIconColor(isSelected: isSelected))
                     }

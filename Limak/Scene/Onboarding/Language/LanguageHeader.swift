@@ -11,6 +11,12 @@ struct LanguageHeader: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Spacing.m) {
             Text("language.title")
+                .font(.titleFont)
+                .foregroundStyle(.titleText)
+            
+            Text("language.subtitle")
+                .font(.subtitleFont)
+                .foregroundStyle(.subtitleText)
                 .font(.limakTitle)
                 .foregroundStyle(.textPrimary)
             

@@ -20,6 +20,15 @@ struct LanguageView: View {
                 selected = true
             } label: {
                 Text("common.continue")
+                    .font(.buttonFont)
+                    .foregroundStyle(.buttonText)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: Height.button)
+                    .background(.brand, in: .rect(cornerRadius: Radius.card))
+            }
+        }
+        .padding()
+        .background(.screenBackground, in: .rect(cornerRadius: Radius.card))
                     .font(.limakButton)
                     .foregroundStyle(.backgroundScreen)
                     .frame(maxWidth: .infinity)

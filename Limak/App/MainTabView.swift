@@ -32,6 +32,7 @@ struct MainTabView: View {
                 .tabItem({ Label(AppTab.menu.title, systemImage: AppTab.menu.icon) })
                 .tag(AppTab.menu)
         }
+        .tint(.brand)
         .tint(.brandPrimary)
     }
 }
