@@ -9,7 +9,7 @@ import SwiftUI
 
 struct MenuView: View {
     var body: some View {
-        Text("Menu")
+        Text("tab.menu")
             .font(.limakLargeTitle)
             .foregroundStyle(.textPrimary)
             .frame(maxWidth: .infinity, maxHeight: .infinity)

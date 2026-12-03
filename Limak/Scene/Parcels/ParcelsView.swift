@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ParcelsView: View {
     var body: some View {
-        Text("Parcels")
+        Text("tab.parcels")
             .font(.limakLargeTitle)
             .foregroundStyle(.textPrimary)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
