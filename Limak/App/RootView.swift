@@ -8,10 +8,14 @@
 import SwiftUI
 
 struct RootView: View {
+    @AppStorage(StorageKey.appLanguage) private var language: AppLanguage = .deviceDefault
+    @AppStorage(StorageKey.hasSelectedLanguage) private var isLanguageSelected = false
     @State private var isSplashShown = true
     
     private var currentScreen: AppScreen {
-        isSplashShown ? .splash : .main
+        if isSplashShown { return .splash }
+        if !isLanguageSelected { return .language }
+        return .main
     }
     
     var body: some View {
@@ -19,11 +23,15 @@ struct RootView: View {
             switch currentScreen {
             case .splash:
                 SplashView()
+            case .language:
+                LanguageView()
             case .main:
                 MainTabView()
             }
         }
-        .animation(.easeInOut, value: isSplashShown)
+        .environment(\.locale, language.locale)
+        .id(language)
+        .animation(.easeInOut, value: currentScreen)
         .task {
             try? await Task.sleep(for: .seconds(2.0))
             isSplashShown = false

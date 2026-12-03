@@ -9,7 +9,7 @@ import SwiftUI
 
 struct HomeView: View {
     var body: some View {
-        Text("Home")
+        Text("tab.home")
             .font(.limakLargeTitle)
             .foregroundStyle(.textPrimary)
             .frame(maxWidth: .infinity, maxHeight: .infinity)

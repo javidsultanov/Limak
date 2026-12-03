@@ -9,7 +9,7 @@ import SwiftUI
 
 struct BalanceView: View {
     var body: some View {
-        Text("Balance")
+        Text("tab.balance")
             .font(.limakLargeTitle)
             .foregroundStyle(.textPrimary)
             .frame(maxWidth: .infinity, maxHeight: .infinity)

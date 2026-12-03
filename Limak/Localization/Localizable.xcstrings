@@ -1,535 +1,535 @@
 {
-    "sourceLanguage" : "en",
-    "strings" : {
-        "common.cancel" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Ləğv et"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Cancel"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Отмена"
-                    }
-                }
-            }
+  "sourceLanguage" : "en",
+  "strings" : {
+    "common.cancel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ləğv et"
+          }
         },
-        "common.close" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Bağla"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Close"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Закрыть"
-                    }
-                }
-            }
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
         },
-        "common.continue" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Davam et"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Continue"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Продолжить"
-                    }
-                }
-            }
-        },
-        "common.done" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Hazırdır"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Done"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Готово"
-                    }
-                }
-            }
-        },
-        "common.error" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Xəta baş verdi"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Something went wrong"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Произошла ошибка"
-                    }
-                }
-            }
-        },
-        "common.loading" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Yüklənir…"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Loading…"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Загрузка…"
-                    }
-                }
-            }
-        },
-        "common.retry" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Yenidən cəhd et"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Retry"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Повторить"
-                    }
-                }
-            }
-        },
-        "common.save" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Yadda saxla"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Save"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Сохранить"
-                    }
-                }
-            }
-        },
-        "language.subtitle" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Tətbiqin dilini sonra Profildə dəyişə bilərsiniz"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "You can change it later in Profile"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Язык можно поменять позже в Профиле"
-                    }
-                }
-            }
-        },
-        "language.title" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Dil seçin"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Choose the language"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Выберите язык"
-                    }
-                }
-            }
-        },
-        "onboarding.order.text" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Anbar ünvanınızı kopyalayın və istədiyiniz mağazadan sifarişinizi tamamlayın."
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Copy your warehouse address and order from any store."
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Скопируйте адрес склада и оформите заказ в любом магазине."
-                    }
-                }
-            }
-        },
-        "onboarding.order.title" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Xaricdən asan sifariş verin"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Order from abroad with ease"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Заказывайте из-за рубежа легко"
-                    }
-                }
-            }
-        },
-        "onboarding.pay.text" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Bəyanı tətbiqdən göndərin, çatdırılma haqqını balansdan ödəyin."
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Send the declaration in the app and pay for delivery from your balance."
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Отправляйте декларацию в приложении и оплачивайте доставку с баланса."
-                    }
-                }
-            }
-        },
-        "onboarding.pay.title" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Bəyan edin və ödəyin"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Declare and pay"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Декларируйте и оплачивайте"
-                    }
-                }
-            }
-        },
-        "onboarding.start" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Başla"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Get started"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Начать"
-                    }
-                }
-            }
-        },
-        "onboarding.track.text" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Anbardan Bakıya qədər hər mərhələ barədə bildiriş alın."
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Get notified at every step from the warehouse to Baku."
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Получайте уведомления на каждом этапе, от склада до Баку."
-                    }
-                }
-            }
-        },
-        "onboarding.track.title" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Bağlamanızı izləyin"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Track your parcel"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Следите за посылкой"
-                    }
-                }
-            }
-        },
-        "settings.language" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Dil"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Language"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Язык"
-                    }
-                }
-            }
-        },
-        "tab.balance" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Balans"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Balance"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Баланс"
-                    }
-                }
-            }
-        },
-        "tab.home" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Ana səhifə"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Home"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Главная"
-                    }
-                }
-            }
-        },
-        "tab.menu" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Menyu"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Menu"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Меню"
-                    }
-                }
-            }
-        },
-        "tab.parcels" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Bağlamalar"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Parcels"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Посылки"
-                    }
-                }
-            }
-        },
-        "tab.profile" : {
-            "extractionState" : "manual",
-            "localizations" : {
-                "az-AZ" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Profil"
-                    }
-                },
-                "en" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Profile"
-                    }
-                },
-                "ru" : {
-                    "stringUnit" : {
-                        "state" : "translated",
-                        "value" : "Профиль"
-                    }
-                }
-            }
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
+          }
         }
+      }
     },
-    "version" : "1.3"
+    "common.close" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bağla"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрыть"
+          }
+        }
+      }
+    },
+    "common.continue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Davam et"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Продолжить"
+          }
+        }
+      }
+    },
+    "common.done" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hazırdır"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
+        }
+      }
+    },
+    "common.error" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xəta baş verdi"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Something went wrong"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Произошла ошибка"
+          }
+        }
+      }
+    },
+    "common.loading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yüklənir…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загрузка…"
+          }
+        }
+      }
+    },
+    "common.retry" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yenidən cəhd et"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
+          }
+        }
+      }
+    },
+    "common.save" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yadda saxla"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить"
+          }
+        }
+      }
+    },
+    "language.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tətbiqin dilini sonra Profildə dəyişə bilərsiniz"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can change it later in Profile"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Язык можно поменять позже в Профиле"
+          }
+        }
+      }
+    },
+    "language.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dil seçin"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a language"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите язык"
+          }
+        }
+      }
+    },
+    "onboarding.order.text" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anbar ünvanınızı kopyalayın və istədiyiniz mağazadan sifarişinizi tamamlayın."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy your warehouse address and order from any store."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопируйте адрес склада и оформите заказ в любом магазине."
+          }
+        }
+      }
+    },
+    "onboarding.order.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xaricdən asan sifariş verin"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Order from abroad with ease"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заказывайте из-за рубежа легко"
+          }
+        }
+      }
+    },
+    "onboarding.pay.text" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bəyanı tətbiqdən göndərin, çatdırılma haqqını balansdan ödəyin."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send the declaration in the app and pay for delivery from your balance."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправляйте декларацию в приложении и оплачивайте доставку с баланса."
+          }
+        }
+      }
+    },
+    "onboarding.pay.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bəyan edin və ödəyin"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Declare and pay"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Декларируйте и оплачивайте"
+          }
+        }
+      }
+    },
+    "onboarding.start" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başla"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get started"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начать"
+          }
+        }
+      }
+    },
+    "onboarding.track.text" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anbardan Bakıya qədər hər mərhələ barədə bildiriş alın."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get notified at every step from the warehouse to Baku."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Получайте уведомления на каждом этапе, от склада до Баку."
+          }
+        }
+      }
+    },
+    "onboarding.track.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bağlamanızı izləyin"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track your parcel"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Следите за посылкой"
+          }
+        }
+      }
+    },
+    "settings.language" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dil"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Язык"
+          }
+        }
+      }
+    },
+    "tab.balance" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Balans"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Balance"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Баланс"
+          }
+        }
+      }
+    },
+    "tab.home" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ana səhifə"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Главная"
+          }
+        }
+      }
+    },
+    "tab.menu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menyu"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Меню"
+          }
+        }
+      }
+    },
+    "tab.parcels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bağlamalar"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parcels"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посылки"
+          }
+        }
+      }
+    },
+    "tab.profile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Профиль"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
 }
