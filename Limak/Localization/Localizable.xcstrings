@@ -231,6 +231,29 @@
         }
       }
     },
+    "onboarding.next" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Növbəti"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Далее"
+          }
+        }
+      }
+    },
     "onboarding.order.text" : {
       "extractionState" : "manual",
       "localizations" : {
