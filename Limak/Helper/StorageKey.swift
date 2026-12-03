@@ -10,4 +10,5 @@ import Foundation
 enum StorageKey {
     static let appLanguage = "appLanguage"
     static let hasSelectedLanguage = "hasSelectedLanguage"
+    static let hasSeenOnboarding = "hasSeenOnboarding"
 }
