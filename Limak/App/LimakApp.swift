@@ -9,9 +9,10 @@ import SwiftUI
 
 @main
 struct LimakApp: App {
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
                 .preferredColorScheme(.light)
         }
     }

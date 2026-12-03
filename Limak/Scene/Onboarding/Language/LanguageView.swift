@@ -29,6 +29,15 @@ struct LanguageView: View {
         }
         .padding()
         .background(.screenBackground, in: .rect(cornerRadius: Radius.card))
+                    .font(.limakButton)
+                    .foregroundStyle(.backgroundScreen)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: Height.button)
+                    .background(.brandPrimary, in: .rect(cornerRadius: Radius.card))
+            }
+        }
+        .padding()
+        .background(.backgroundScreen, in: .rect(cornerRadius: Radius.card))
         .padding()
     }
 }

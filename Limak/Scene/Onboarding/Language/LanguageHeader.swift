@@ -17,6 +17,12 @@ struct LanguageHeader: View {
             Text("language.subtitle")
                 .font(.subtitleFont)
                 .foregroundStyle(.subtitleText)
+                .font(.limakTitle)
+                .foregroundStyle(.textPrimary)
+            
+            Text("language.subtitle")
+                .font(.limakBodyRegular)
+                .foregroundStyle(.textSecondary)
         }
     }
 }
