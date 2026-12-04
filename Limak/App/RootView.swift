@@ -10,11 +10,13 @@ import SwiftUI
 struct RootView: View {
     @AppStorage(StorageKey.appLanguage) private var language: AppLanguage = .deviceDefault
     @AppStorage(StorageKey.hasSelectedLanguage) private var isLanguageSelected = false
+    @AppStorage(StorageKey.hasSeenOnboarding) private var isOnboardingFinished = false
     @State private var isSplashShown = true
     
     private var currentScreen: AppScreen {
         if isSplashShown { return .splash }
         if !isLanguageSelected { return .language }
+        if !isOnboardingFinished { return .onboarding }
         return .main
     }
     
@@ -25,6 +27,8 @@ struct RootView: View {
                 SplashView()
             case .language:
                 LanguageView()
+            case .onboarding:
+                OnboardingView()
             case .main:
                 MainTabView()
             }

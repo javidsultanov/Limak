@@ -10,5 +10,6 @@ import Foundation
 enum AppScreen {
     case splash
     case language
+    case onboarding
     case main
 }

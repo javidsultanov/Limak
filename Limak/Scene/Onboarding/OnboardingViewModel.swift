@@ -17,7 +17,7 @@ final class OnboardingViewModel {
         currentPage == pages.last
     }
     
-    var buttonTitle: String {
+    var buttonTitle: LocalizedStringKey {
         isLastPage ? "onboarding.start" : "onboarding.next"
     }
     
@@ -27,7 +27,7 @@ final class OnboardingViewModel {
     }
         
     func setDotWidth(for page: OnboardingPage) -> CGFloat {
-        page == currentPage ? 24 : 8
+        page == currentPage ? 32 : 16
     }
     
     func setDotColor(for page: OnboardingPage) -> Color {
