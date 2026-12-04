@@ -11,6 +11,7 @@ import Observation
 @Observable
 final class SignUpViewModel {
     var phoneNumber = ""
+    var currentStep: SignUpStep = .phone
     
     var isNumberValid: Bool {
         phoneNumber.count == 9
@@ -21,5 +22,10 @@ final class SignUpViewModel {
         if digits != phoneNumber {
             phoneNumber = digits
         }
+    }
+    
+    func showNextStep() {
+        guard let nextStep = SignUpStep(rawValue: currentStep.rawValue + 1) else { return }
+        currentStep = nextStep
     }
 }

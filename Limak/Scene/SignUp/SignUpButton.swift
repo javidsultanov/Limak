@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct SignUpButton: View {
-    var title: LocalizedStringKey = "signup.title"
+    var title: LocalizedStringKey = "signup.send.code"
     var isEnabled = true
     
     var body: some View {

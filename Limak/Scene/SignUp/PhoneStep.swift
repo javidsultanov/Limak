@@ -1,5 +1,5 @@
 //
-//  SignUpPhoneField.swift
+//  PhoneStep.swift
 //  Limak
 //
 //  Created by Javid Sultanov on 04.12.26.
@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct SignUpPhoneField: View {
+struct PhoneStep: View {
     @Bindable var viewModel = SignUpViewModel()
     
     var body: some View {
@@ -48,5 +48,5 @@ struct SignUpPhoneField: View {
 }
 
 #Preview {
-    SignUpPhoneField()
+    PhoneStep()
 }
