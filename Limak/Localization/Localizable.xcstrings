@@ -438,6 +438,190 @@
         }
       }
     },
+    "signup.phone.hint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operator kodu ilə 9 rəqəm"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "9 digits with operator code"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "9 цифр с кодом оператора"
+          }
+        }
+      }
+    },
+    "signup.phone.label" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mobil nömrə"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mobile number"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мобильный номер"
+          }
+        }
+      }
+    },
+    "signup.phone.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mobil nömrənizi daxil edin, SMS ilə 4 rəqəmli kod göndərək"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your mobile number and we'll text you a 4-digit code"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите номер мобильного, мы отправим 4-значный код по SMS"
+          }
+        }
+      }
+    },
+    "signup.send.code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kod göndər"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send code"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить код"
+          }
+        }
+      }
+    },
+    "signup.step.code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Kod"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Code"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Код"
+          }
+        }
+      }
+    },
+    "signup.step.details" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Məlumatlar"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Details"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Данные"
+          }
+        }
+      }
+    },
+    "signup.step.phone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Nömrə"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Number"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Номер"
+          }
+        }
+      }
+    },
+    "signup.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "az-AZ" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qeydiyyat"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Регистрация"
+          }
+        }
+      }
+    },
     "tab.balance" : {
       "extractionState" : "manual",
       "localizations" : {
