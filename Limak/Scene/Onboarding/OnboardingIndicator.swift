@@ -13,9 +13,13 @@ struct OnboardingIndicator: View {
     var body: some View {
         HStack(spacing: Spacing.s) {
             ForEach(viewModel.pages) { page in
-                Capsule()
-                    .fill(viewModel.setDotColor(for: page))
-                    .frame(width: viewModel.setDotWidth(for: page), height: 8)
+                Button {
+                    withAnimation { viewModel.showPage(page) }
+                } label: {
+                    Capsule()
+                        .fill(viewModel.setDotColor(for: page))
+                        .frame(width: viewModel.setDotWidth(for: page), height: 8)
+                }
             }
         }
         .animation(.easeInOut, value: viewModel.currentPage)
