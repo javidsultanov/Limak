@@ -1,5 +1,5 @@
 //
-//  SignUpButtonLabel.swift
+//  SignUpButton.swift
 //  Limak
 //
 //  Created by Javid Sultanov on 04.12.26.
@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct SignUpButtonLabel: View {
+struct SignUpButton: View {
     var title: LocalizedStringKey = "signup.title"
     var isEnabled = true
     
@@ -23,8 +23,8 @@ struct SignUpButtonLabel: View {
 }
 
 #Preview {
-    SignUpButtonLabel()
+    SignUpButton()
 }
 #Preview {
-    SignUpButtonLabel(isEnabled: false)
+    SignUpButton(isEnabled: false)
 }
